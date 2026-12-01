@@ -60,6 +60,6 @@ Edge、Chrome、Brave、Word、用 Edge 開的 PDF、記事本、LINE、Windows 
 
 ## 原始碼與授權
 
-這個 repo 只放下載檔與說明。程式碼跟 NVDA 附加元件共用大字顯示的部分，放在 [NVDA-largePrint](https://github.com/hurthuang/NVDA-largePrint) 的 `app/` 資料夾。
+這個 repo 只放下載檔與說明。程式碼跟 NVDA 附加元件共用大字顯示的部分，放在 [NVDA-largePrint 的 `app/` 資料夾](https://github.com/hurthuang/NVDA-largePrint/tree/standalone-app/app)（目前在 `standalone-app` 分支）。
 
 授權：GPL v2（見 [LICENSE](LICENSE)）。注音字型是注音芫荽（OFL），破音字資料來自小麥注音（MIT）等，授權檔在下載檔的 `_internal\core\zhuyin` 裡。
