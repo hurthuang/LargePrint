@@ -63,9 +63,18 @@ Edge、Chrome、Brave（含設定頁）、Google Keep、Word、用 Edge 開的 P
 
 請到 [Issues](https://github.com/hurthuang/LargePrint/issues) 回報，寫下用的是哪個程式、做了什麼、看到什麼。可以的話附上記錄檔 `%APPDATA%\LargePrintApp\app.log`（不會記下抓到的字）。
 
-## 用 NVDA 的話
+## 用 NVDA 的話：用附加元件版
 
-用 NVDA 的學生請改用 NVDA 附加元件版：[NVDA-largePrint](https://github.com/hurthuang/NVDA-largePrint)（也可以從 NVDA 附加元件商店安裝）。
+大字顯示有兩種：這個獨立版，和 NVDA 附加元件版 [NVDA-largePrint](https://github.com/hurthuang/NVDA-largePrint)（也可以從 NVDA 附加元件商店安裝）。
+
+| | 獨立版（這個） | 附加元件版 |
+|---|---|---|
+| 顯示什麼 | 滑鼠指的那一行、打字時游標那一行 | NVDA 念的句子 |
+| 給誰用 | 不用 NVDA、用滑鼠的低視力學生 | 用 NVDA、聽語音也看大字的學生 |
+| 聲音 | 預設不出聲，按快速鍵才念 | NVDA 念 |
+| 只有這一版有 | 原文上的外框、閱讀尺、組字放大 | 讀出全部時跟著跑、往回看念過的句子、標題表格等位置資訊 |
+
+用 NVDA 的學生用附加元件版就夠了：開著 NVDA 的跟隨滑鼠朗讀（NVDA+M），滑鼠指到的字也會用大字顯示。兩個不要一起開，會出現兩個大字視窗；獨立版發現附加元件在執行時，會問要不要把自己關掉（可以順便取消開機自動開啟）；真的要兩個一起開，在設定的「開啟」那一段取消詢問。
 
 ## 原始碼與授權
 
