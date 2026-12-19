@@ -56,12 +56,12 @@
 
 ## 可以用的程式
 
-Edge、Chrome、Brave（含設定頁）、Google Keep、Word、用 Edge 開的 PDF、記事本、LINE、Windows Terminal 都測過。其他程式要看它有沒有把文字提供給輔助科技，有些只抓得到按鈕、選單的名稱。
+Edge、Chrome、Brave（含設定頁）、Google Keep、Word、用 Edge 開的 PDF、記事本（新版、舊版）、LibreOffice Writer、LINE、Windows Terminal 都測過。其他程式要看它有沒有把文字提供給輔助科技，有些只抓得到按鈕、選單的名稱。
 
 ## 已知限制
 
 - Windows Terminal 裡，組字中的注音看不到（選字和選好的字看得到）。
-- 倉頡等其他輸入法的候選字還沒測過。
+- 候選字只支援微軟注音；PIME（新酷音、點字酷音）的候選字不會放大，倉頡等其他輸入法還沒測過。
 - 組字放大是把螢幕畫面放大，倍數越大越糊。
 - 沒有數位簽章，第一次開會出現 Windows 的警告；少數防毒軟體可能誤判。
 
@@ -84,6 +84,6 @@ Edge、Chrome、Brave（含設定頁）、Google Keep、Word、用 Edge 開的 P
 
 ## 原始碼與授權
 
-這個 repo 只放下載檔與說明。程式碼跟 NVDA 附加元件共用大字顯示的部分，放在 [NVDA-largePrint 的 `app/` 資料夾](https://github.com/hurthuang/NVDA-largePrint/tree/standalone-app/app)（目前在 `standalone-app` 分支）。
+這個 repo 只放下載檔與說明。程式碼跟 NVDA 附加元件共用大字顯示的部分，放在 [NVDA-largePrint 的 `app/` 資料夾](https://github.com/hurthuang/NVDA-largePrint/tree/main/app)。
 
 授權：GPL v2（見 [LICENSE](LICENSE)）。注音字型是注音芫荽（OFL），破音字資料來自小麥注音（MIT）等，授權檔在下載檔的 `_internal\core\zhuyin` 裡。
